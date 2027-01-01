@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./qwertyuiop.png" alt="Aman Ali Banner" width="100%">
+  <img src="./banner-final.png" alt="Aman Ali Banner" width="100%">
 </p>
 
 # Hi 👋 I'm Aman Ali
